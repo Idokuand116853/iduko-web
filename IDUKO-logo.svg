@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" fill="none" role="img">
+  <title>IDUKO — La génesis del espacio</title>
+  <desc>Logotipo IDUKO en versión oscura (para fondos claros). Wordmark en tipografía Cormorant Garamond Light con tagline en caja alta.</desc>
+
+  <!-- ── WORDMARK: IDUKO ── -->
+  <!-- Tipografía referencia: Cormorant Garamond Light, trazado vectorial manual -->
+  <!-- I -->
+  <rect x="0" y="8" width="2" height="56" fill="#1A1A1A"/>
+
+  <!-- D -->
+  <path d="M16 8 L16 64 L34 64 Q54 64 54 36 Q54 8 34 8 Z" fill="#1A1A1A"/>
+  <path d="M20 13 L32 13 Q49 13 49 36 Q49 59 32 59 L20 59 Z" fill="#F5F2EE"/>
+
+  <!-- U -->
+  <path d="M68 8 L68 46 Q68 64 86 64 Q104 64 104 46 L104 8" stroke="#1A1A1A" stroke-width="2" fill="none" stroke-linecap="square"/>
+
+  <!-- K -->
+  <rect x="118" y="8" width="2" height="56" fill="#1A1A1A"/>
+  <path d="M120 36 L142 8" stroke="#1A1A1A" stroke-width="2" fill="none" stroke-linecap="square"/>
+  <path d="M120 36 L142 64" stroke="#1A1A1A" stroke-width="2" fill="none" stroke-linecap="square"/>
+
+  <!-- O -->
+  <ellipse cx="168" cy="36" rx="20" ry="28" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+
+  <!-- Separador -->
+  <rect x="210" y="28" width="1" height="16" fill="#B8A47A" opacity="0.5"/>
+
+  <!-- Tagline: LA GÉNESIS DEL ESPACIO -->
+  <text x="226" y="33"
+    font-family="'DM Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-weight="200"
+    font-size="8"
+    letter-spacing="3"
+    fill="#5A5A5A"
+    text-anchor="start"
+    dominant-baseline="middle">LA GÉNESIS DEL ESPACIO</text>
+</svg>

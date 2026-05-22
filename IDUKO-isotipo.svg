@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img">
+  <title>IDUKO — Isotipo</title>
+  <desc>
+    Isotipo IDUKO: módulo cuadrado dividido en cuatro cuadrantes con contraste diagonal lleno-vacío.
+    Concepto: la génesis del espacio. Inspirado en el concepto japonés de "ma" (間) y en planos arquitectónicos.
+    Los cuadrantes opuestos llenos representan presencia; los vacíos, potencial.
+    Los ejes cartesianos simbolizan orden, sistema y coordenadas.
+    El núcleo central es el punto de origen: la génesis.
+    Versión principal — sobre fondo claro / uso en fondo blanco o lino.
+  </desc>
+
+  <!-- Marco exterior — contorno del sistema -->
+  <rect x="16" y="16" width="168" height="168"
+    stroke="#2C2C2C" stroke-width="1" fill="none" opacity="0.3"/>
+
+  <!-- Cuadrante superior izquierdo — LLENO (presencia) -->
+  <rect x="16" y="16" width="82" height="82" fill="#1A1A1A" opacity="0.92"/>
+
+  <!-- Cuadrante inferior derecho — LLENO (presencia) -->
+  <rect x="102" y="102" width="82" height="82" fill="#1A1A1A" opacity="0.92"/>
+
+  <!-- Cuadrante superior derecho — VACÍO (potencial) -->
+  <rect x="102" y="16" width="82" height="82"
+    stroke="#2C2C2C" stroke-width="0.75" fill="none" opacity="0.25"/>
+
+  <!-- Cuadrante inferior izquierdo — VACÍO (potencial) -->
+  <rect x="16" y="102" width="82" height="82"
+    stroke="#2C2C2C" stroke-width="0.75" fill="none" opacity="0.25"/>
+
+  <!-- Eje vertical — sistema cartesiano -->
+  <line x1="100" y1="16" x2="100" y2="184"
+    stroke="#F5F2EE" stroke-width="2.5" opacity="0.75"/>
+
+  <!-- Eje horizontal — sistema cartesiano -->
+  <line x1="16" y1="100" x2="184" y2="100"
+    stroke="#F5F2EE" stroke-width="2.5" opacity="0.75"/>
+
+  <!-- Núcleo — el punto de génesis -->
+  <rect x="87" y="87" width="26" height="26" fill="#F5F2EE"/>
+
+  <!-- Punto de acento dorado — firma de valor -->
+  <rect x="92" y="92" width="16" height="16" fill="#B8A47A" opacity="0.6"/>
+</svg>

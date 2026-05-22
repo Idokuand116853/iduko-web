@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" fill="none" role="img">
+  <title>IDUKO — Sistema de Logo Completo</title>
+  <desc>Todas las variantes del logotipo IDUKO: versión oscura, versión clara, versión monocromática y combinación isotipo + wordmark.</desc>
+
+  <!-- ══════════════════════════════════════════════════════
+       VARIANTE 1: COMBO OSCURO (sobre fondo claro)
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="0" width="380" height="200" fill="#FAF9F7"/>
+  <text x="20" y="18" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#8C8C8C">VARIANTE OSCURA · FONDO CLARO</text>
+
+  <!-- Isotipo pequeño -->
+  <g transform="translate(40, 50)">
+    <rect x="2" y="2" width="56" height="56" stroke="#2C2C2C" stroke-width="0.75" fill="none" opacity="0.3"/>
+    <rect x="2" y="2" width="27" height="27" fill="#1A1A1A" opacity="0.92"/>
+    <rect x="31" y="31" width="27" height="27" fill="#1A1A1A" opacity="0.92"/>
+    <rect x="31" y="2" width="27" height="27" stroke="#2C2C2C" stroke-width="0.5" fill="none" opacity="0.25"/>
+    <rect x="2" y="31" width="27" height="27" stroke="#2C2C2C" stroke-width="0.5" fill="none" opacity="0.25"/>
+    <line x1="30" y1="2" x2="30" y2="58" stroke="#FAF9F7" stroke-width="1.8" opacity="0.8"/>
+    <line x1="2" y1="30" x2="58" y2="30" stroke="#FAF9F7" stroke-width="1.8" opacity="0.8"/>
+    <rect x="25.5" y="25.5" width="9" height="9" fill="#FAF9F7"/>
+    <rect x="27.5" y="27.5" width="5" height="5" fill="#B8A47A" opacity="0.6"/>
+  </g>
+
+  <!-- Wordmark oscuro -->
+  <text x="118" y="72"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-weight="300"
+    font-size="40"
+    letter-spacing="8"
+    fill="#1A1A1A">IDUKO</text>
+  <text x="118" y="90"
+    font-family="'DM Sans', 'Helvetica Neue', sans-serif"
+    font-weight="200"
+    font-size="7"
+    letter-spacing="3.5"
+    fill="#B8A47A">LA GÉNESIS DEL ESPACIO</text>
+
+  <!-- Línea divisora -->
+  <rect x="108" y="48" width="1" height="52" fill="#C4C0B8" opacity="0.5"/>
+
+  <!-- ══════════════════════════════════════════════════════
+       VARIANTE 2: COMBO CLARO (sobre fondo oscuro)
+  ══════════════════════════════════════════════════════ -->
+  <rect x="400" y="0" width="400" height="200" fill="#0E0E0E"/>
+  <text x="420" y="18" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#5A5A5A">VARIANTE CLARA · FONDO OSCURO</text>
+
+  <!-- Isotipo claro -->
+  <g transform="translate(440, 50)">
+    <rect x="2" y="2" width="56" height="56" stroke="#B8A47A" stroke-width="0.75" fill="none" opacity="0.35"/>
+    <rect x="2" y="2" width="27" height="27" fill="#B8A47A" opacity="0.85"/>
+    <rect x="31" y="31" width="27" height="27" fill="#B8A47A" opacity="0.85"/>
+    <rect x="31" y="2" width="27" height="27" stroke="#B8A47A" stroke-width="0.5" fill="none" opacity="0.3"/>
+    <rect x="2" y="31" width="27" height="27" stroke="#B8A47A" stroke-width="0.5" fill="none" opacity="0.3"/>
+    <line x1="30" y1="2" x2="30" y2="58" stroke="#0E0E0E" stroke-width="1.8" opacity="0.7"/>
+    <line x1="2" y1="30" x2="58" y2="30" stroke="#0E0E0E" stroke-width="1.8" opacity="0.7"/>
+    <rect x="25.5" y="25.5" width="9" height="9" fill="#0E0E0E"/>
+  </g>
+
+  <!-- Wordmark claro -->
+  <text x="520" y="72"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-weight="300"
+    font-size="40"
+    letter-spacing="8"
+    fill="#EDE9E2">IDUKO</text>
+  <text x="520" y="90"
+    font-family="'DM Sans', 'Helvetica Neue', sans-serif"
+    font-weight="200"
+    font-size="7"
+    letter-spacing="3.5"
+    fill="#B8A47A">LA GÉNESIS DEL ESPACIO</text>
+
+  <rect x="510" y="48" width="1" height="52" fill="#5A5A5A" opacity="0.5"/>
+
+  <!-- ══════════════════════════════════════════════════════
+       VARIANTE 3: ISOTIPO STANDALONE — 4 versiones
+  ══════════════════════════════════════════════════════ -->
+  <text x="20" y="228" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#8C8C8C">ISOTIPO — VARIANTES INDEPENDIENTES</text>
+
+  <!-- Isotipo grande oscuro -->
+  <rect x="20" y="240" width="160" height="160" fill="#FAF9F7"/>
+  <g transform="translate(60, 280)">
+    <rect x="4" y="4" width="80" height="80" stroke="#2C2C2C" stroke-width="0.75" fill="none" opacity="0.25"/>
+    <rect x="4" y="4" width="39" height="39" fill="#1A1A1A" opacity="0.9"/>
+    <rect x="45" y="45" width="39" height="39" fill="#1A1A1A" opacity="0.9"/>
+    <rect x="45" y="4" width="39" height="39" stroke="#2C2C2C" stroke-width="0.5" fill="none" opacity="0.2"/>
+    <rect x="4" y="45" width="39" height="39" stroke="#2C2C2C" stroke-width="0.5" fill="none" opacity="0.2"/>
+    <line x1="44" y1="4" x2="44" y2="84" stroke="#FAF9F7" stroke-width="2" opacity="0.8"/>
+    <line x1="4" y1="44" x2="84" y2="44" stroke="#FAF9F7" stroke-width="2" opacity="0.8"/>
+    <rect x="38" y="38" width="12" height="12" fill="#FAF9F7"/>
+    <rect x="40" y="40" width="8" height="8" fill="#B8A47A" opacity="0.65"/>
+  </g>
+  <text x="100" y="428" text-anchor="middle"
+    font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#8C8C8C">PRINCIPAL</text>
+
+  <!-- Isotipo grande claro -->
+  <rect x="210" y="240" width="160" height="160" fill="#0E0E0E"/>
+  <g transform="translate(250, 280)">
+    <rect x="4" y="4" width="80" height="80" stroke="#B8A47A" stroke-width="0.75" fill="none" opacity="0.3"/>
+    <rect x="4" y="4" width="39" height="39" fill="#B8A47A" opacity="0.88"/>
+    <rect x="45" y="45" width="39" height="39" fill="#B8A47A" opacity="0.88"/>
+    <rect x="45" y="4" width="39" height="39" stroke="#B8A47A" stroke-width="0.5" fill="none" opacity="0.3"/>
+    <rect x="4" y="45" width="39" height="39" stroke="#B8A47A" stroke-width="0.5" fill="none" opacity="0.3"/>
+    <line x1="44" y1="4" x2="44" y2="84" stroke="#0E0E0E" stroke-width="2" opacity="0.7"/>
+    <line x1="4" y1="44" x2="84" y2="44" stroke="#0E0E0E" stroke-width="2" opacity="0.7"/>
+    <rect x="38" y="38" width="12" height="12" fill="#0E0E0E"/>
+  </g>
+  <text x="290" y="428" text-anchor="middle"
+    font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#5A5A5A">INVERSIÓN</text>
+
+  <!-- Isotipo monocromático -->
+  <rect x="400" y="240" width="160" height="160" fill="#EDE9E2"/>
+  <g transform="translate(440, 280)">
+    <rect x="4" y="4" width="80" height="80" stroke="#1A1A1A" stroke-width="0.75" fill="none"/>
+    <rect x="4" y="4" width="39" height="39" fill="#1A1A1A"/>
+    <rect x="45" y="45" width="39" height="39" fill="#1A1A1A"/>
+    <rect x="45" y="4" width="39" height="39" stroke="#1A1A1A" stroke-width="0.5" fill="none" opacity="0.4"/>
+    <rect x="4" y="45" width="39" height="39" stroke="#1A1A1A" stroke-width="0.5" fill="none" opacity="0.4"/>
+    <line x1="44" y1="4" x2="44" y2="84" stroke="#EDE9E2" stroke-width="2" opacity="0.9"/>
+    <line x1="4" y1="44" x2="84" y2="44" stroke="#EDE9E2" stroke-width="2" opacity="0.9"/>
+    <rect x="38" y="38" width="12" height="12" fill="#EDE9E2"/>
+  </g>
+  <text x="480" y="428" text-anchor="middle"
+    font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#5A5A5A">MONOCROMÁTICO</text>
+
+  <!-- Isotipo reducción mínima (outline) -->
+  <rect x="610" y="240" width="160" height="160" fill="#0E0E0E"/>
+  <g transform="translate(650, 280)">
+    <rect x="4" y="4" width="80" height="80" stroke="#B8A47A" stroke-width="0.75" fill="none" opacity="0.5"/>
+    <rect x="4" y="4" width="39" height="39" stroke="#B8A47A" stroke-width="0.75" fill="none"/>
+    <rect x="45" y="45" width="39" height="39" stroke="#B8A47A" stroke-width="0.75" fill="none"/>
+    <line x1="44" y1="4" x2="44" y2="84" stroke="rgba(184,164,122,0.3)" stroke-width="0.5"/>
+    <line x1="4" y1="44" x2="84" y2="44" stroke="rgba(184,164,122,0.3)" stroke-width="0.5"/>
+    <circle cx="44" cy="44" r="5" fill="#B8A47A"/>
+  </g>
+  <text x="690" y="428" text-anchor="middle"
+    font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#5A5A5A">REDUCCIÓN</text>
+
+  <!-- ══════════════════════════════════════════════════════
+       VARIANTE 4: WORDMARK STANDALONE (sin isotipo)
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="460" width="800" height="120" fill="#1A1A1A"/>
+  <text x="400" y="518" text-anchor="middle"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-weight="300"
+    font-size="72"
+    letter-spacing="20"
+    fill="#EDE9E2">IDUKO</text>
+  <text x="400" y="543" text-anchor="middle"
+    font-family="'DM Sans', 'Helvetica Neue', sans-serif"
+    font-weight="200"
+    font-size="9"
+    letter-spacing="6"
+    fill="#B8A47A">LA GÉNESIS DEL ESPACIO</text>
+
+  <!-- ══════════════════════════════════════════════════════
+       ZONA DE EXCLUSIÓN / ESPACIADO MÍNIMO
+  ══════════════════════════════════════════════════════ -->
+  <rect x="0" y="595" width="800" height="105" fill="#FAF9F7"/>
+  <text x="20" y="613" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="7" letter-spacing="2" fill="#8C8C8C">ESPACIO MÍNIMO Y TAMAÑOS RECOMENDADOS</text>
+
+  <!-- Demostración de zona de exclusión alrededor del isotipo -->
+  <rect x="60" y="624" width="60" height="60" fill="#FAF9F7" stroke="#C4C0B8" stroke-width="0.5" stroke-dasharray="3,3"/>
+  <!-- Isotipo al mínimo (32px) -->
+  <g transform="translate(72, 636)">
+    <rect x="1" y="1" width="36" height="36" stroke="#2C2C2C" stroke-width="0.5" fill="none" opacity="0.2"/>
+    <rect x="1" y="1" width="17" height="17" fill="#1A1A1A" opacity="0.9"/>
+    <rect x="20" y="20" width="17" height="17" fill="#1A1A1A" opacity="0.9"/>
+    <line x1="19" y1="1" x2="19" y2="37" stroke="#FAF9F7" stroke-width="1.2" opacity="0.8"/>
+    <line x1="1" y1="19" x2="37" y2="19" stroke="#FAF9F7" stroke-width="1.2" opacity="0.8"/>
+    <rect x="16" y="16" width="6" height="6" fill="#FAF9F7"/>
+  </g>
+  <text x="90" y="698" text-anchor="middle"
+    font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="6.5" fill="#8C8C8C">Mín. 32px</text>
+
+  <text x="200" y="650" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="8" letter-spacing="0.5" fill="#5A5A5A">Zona de exclusión recomendada: igual al ancho de un cuadrante del isotipo en cada lado.</text>
+  <text x="200" y="668" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="8" letter-spacing="0.5" fill="#5A5A5A">Tamaños de exportación: 2048px · 1024px · 512px · 256px · 32px (favicon).</text>
+  <text x="200" y="686" font-family="'DM Sans', sans-serif" font-weight="200"
+    font-size="8" letter-spacing="0.5" fill="#5A5A5A">Formato preferido web: SVG · PNG con fondo transparente. Impresión: PDF/SVG.</text>
+</svg>
